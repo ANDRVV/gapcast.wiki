@@ -225,7 +225,7 @@ Work with pcap:
 
 <h3 align="center">-d</h3>
 
-<p>The -d parameter is used to disable shifting of inactive devices. <a href="https://github.com/ANDRVV/gapcast#what-is-shifting-of-inactive-devices">More info</a>.</p>
+<p>The -d parameter is used to disable shifting of inactive devices. Is the <strong>movement of devices to an inactive section not visible in the terminal</strong>. This movement is enabled when a device is inactive for <strong>30 seconds</strong>, if the device shows up after 30 seconds it becomes "active" and restores all data. If you want to deactivate the process of moving devices to the inactive section, add the <code>-d</code> parameter.</p>
 
 <p>Syntax:</p>
 
