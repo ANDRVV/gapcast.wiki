@@ -69,7 +69,7 @@
 <li>Exit with managed mode</li>
 </ul>
 <p><strong>[CTRL-T]</strong> -> Opens the injection table, for information <a href="https://github.com/ANDRVV/gapcast/wiki/Injection-Table">click here</a>.</p>
-<p><strong>[CTRL-E]</strong> -> Puts the program on pause, useful for copying <i>mac addresses</i> without closing the program. Or it can be used to reset the scan, pausing and unpausing, which can be useful if there has been a disconnection from the adapter or something else.</p>
+<p><strong>[CTRL-E]</strong> -> Puts the program on pause, useful for copying <i>mac addresses</i> without closing the program. Or it can be used to reset the scan, stop and unstop, which can be useful if there has been a disconnection from the adapter or something else.</p>
 <p><strong>[CTRL-C]</strong> -> Closes the program instantly, enabling managed mode.</p>
 
 
