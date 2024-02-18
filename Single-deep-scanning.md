@@ -1,5 +1,5 @@
 <h1 align="center">Single Deep Scanning Info</h1>
-<img src="https://github.com/ANDRVV/gapcast/blob/main/images/wiki/structure/scfull.gif?raw=true" align="right" width="475" alt="single deep scanning Example.">
+<img src="https://github.com/ANDRVV/gapcast/blob/main/images/wiki/structure/scfull.png?raw=true" align="right" width="475" alt="single deep scanning Example.">
 
 <p align="left">Adding the <code>-sc &#60;target's mac&#62;</code> parameter enables the deep scan functionality on a single target.</p>
 
