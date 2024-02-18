@@ -1,0 +1,27 @@
+<h1 align="center">Single Deep Scanning Info</h1>
+<img src="https://github.com/ANDRVV/gapcast/blob/main/images/wiki/structure/scfull.gif?raw=true" align="right" width="475" alt="single deep scanning Example.">
+
+<p align="left">Adding the <code>-sc &#60;target's mac&#62;</code> parameter enables the deep scan functionality on a single target.</p>
+
+<h2 align="center">Loading details</h2>
+
+<p><strong>Phase 1</strong> of loading, Gapcast tries to locate the target by analyzing the channels.</p>
+
+<p><strong>Phase 2</strong> is the most important one, to collect all the information that's part of the target it need to send any packet, if the target is a station it could take more time.</p>
+
+<p><strong>Phase 3</strong> is the fastest one, here the approximate distances are calculated based on the RX antenna (own antenna) and the organization of some information.</p>
+
+<h2 align="center">Response info</h2>
+
+<p><strong>[ESSID]</strong> -> The name of the ACCESS POINT.</p>
+<p><strong>[BSSID]</strong> -> The MAC address of source.</p>
+<p><strong>[CHANNEL]</strong> -> The communication channel.</p>
+<p><strong>[VENDOR]</strong> -> The target manufacturer.</p>
+<p><strong>[SENDED-PKT]</strong> -> The packets sent by the target.</p>
+<p><strong>[RECEVD-PKT]</strong> -> The received packets.</p>
+<p><strong>[ACK]</strong> -> The ack packets sent/received.</p>
+<p><strong>[RECEVD-DBM]</strong> -> RSSI expressed in dBm of the target.</p>
+<p><strong>[ANT-2DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 2 dBi.</p>
+<p><strong>[ANT-3DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 3 dBi.</p>
+<p><strong>[ANT-5DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 5 dBi.</p>
+</p><strong>[DEVICE-TYPE]</strong> -> The device type, between STATION and ACCESS POINT.</p>
