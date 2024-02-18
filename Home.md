@@ -37,6 +37,9 @@ Work with pcap:
         Write to pcap file.
     -l <file>.pcap
         Load pcap file.
+Features:
+    -sc <BSSID> : string
+        Scan a single target carefully.
 ```
 
 <h2 align="center">Description & explanations</h2>
@@ -60,7 +63,8 @@ Work with pcap:
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-d">-d</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Disable inactive devices hider.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> &nbsp;&nbsp;&nbsp;&nbsp;Enable RadarRSSI.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-w">-w</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Write to pcap file.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-sc</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scan a single target carefully.</li>
 </ul>
 
 <h3 align="center">--show-i</h3>
@@ -308,6 +312,27 @@ Work with pcap:
 ./gapcast -l out.pcap -i wlan0
 
 ./gapcast -i wlan0 -2.4+5g -c 10,50,36,2,172 -w updated.pcap -l out.pcap
+```
+
+<h3 align="center">-sc</h3>
+
+<p>The -sc parameter it's used to scan a single target receiving multiple information, for detailed information <a href="https://github.com/ANDRVV/gapcast/single-deep-scanning">click here</a>.</p>
+
+> **Note**
+> When using -sc all parameters except [-i](https://github.com/ANDRVV/gapcast/wiki#-i) and the parameters to change the band such as [-5g](https://github.com/ANDRVV/gapcast/wiki#-5g) or [-2.4+5g](https://github.com/ANDRVV/gapcast/wiki#-2.4+5g) they are discarded.
+
+<p>Syntax:</p>
+
+```bash
+-sc <mac's target>
+```
+
+<p>Example:</p>
+
+```bash
+./gapcast -i wlan0 -sc 32:4e:24:14:f2:9e -5g
+
+./gapcast -i wlan0 -sc 32:4e:33:a7:bb:3f
 ```
 
 <hr>
