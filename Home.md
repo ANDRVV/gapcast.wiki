@@ -69,7 +69,7 @@ Features:
 
 <h3 align="center">--show-i</h3>
 
-<p>The -show-i parameter is used to show all the available network interfaces by attaching the mac addresses. It is used to suggest the network interface to use in the <a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> parameter with the name</p>
+<p>The -show-i parameter it is used to see all available network interfaces and see their information, such as mode, mac, channel, driver, vendor. It is used to suggest the network interface to use with the <a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> parameter.</p>
 
 <p>Syntax:</p>
 
