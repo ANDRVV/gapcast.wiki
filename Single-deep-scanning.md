@@ -14,7 +14,7 @@
 <h2 align="center">Response info</h2>
 
 <p><strong>[ESSID]</strong> -> The name of the ACCESS POINT.</p>
-<p><strong>[BSSID]</strong> -> The MAC address of source.</p>
+<p><strong>[BSSID]</strong> -> The MAC address of ACCESS POINT.</p>
 <p><strong>[CHANNEL]</strong> -> The communication channel.</p>
 <p><strong>[VENDOR]</strong> -> The target manufacturer.</p>
 <p><strong>[SENDED-PKT]</strong> -> The packets sent by the target.</p>
