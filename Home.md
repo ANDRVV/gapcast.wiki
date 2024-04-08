@@ -16,6 +16,8 @@ Interfaces & band misc:
         Start with 5 Ghz band.
    -2.4+5g
         Start with 2.4/5 Ghz band.
+   -nm-restart
+	Restart Network Manager. (Only for Linux)
 
 Filter misc:
    -c <channel> : int
@@ -52,19 +54,20 @@ Features:
 
 <h2 align="center">Parameters</h2>
 <ul>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-show-i">-show-i</a> &nbsp;Shows available network interfaces.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select network interface.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-5g">-5g</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Start with 5 Ghz band.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-245g">-2.4+5g</a> &nbsp;Start with 2.4/5 Ghz band.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-c">-c</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select working channel.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-b">-b</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select BSSID filter.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-p">-p</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select BSSID prefix filter.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-beacon">-beacon</a> Shows only beacons.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-d">-d</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Disable inactive devices hider.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> &nbsp;&nbsp;&nbsp;&nbsp;Enable RadarRSSI.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-w">-w</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Write to pcap file.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-sc</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scan a single target carefully.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-show-i">-show-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shows available network interfaces.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select network interface.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-5g">-5g</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Start with 5 Ghz band.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-245g">-2.4+5g</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Start with 2.4/5 Ghz band.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-c">-c</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select working channel.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-b">-b</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select BSSID filter.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-p">-p</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select BSSID prefix filter.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-beacon">-beacon</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shows only beacons.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-d">-d</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Disable inactive devices hider.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Enable RadarRSSI.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-w">-w</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Write to pcap file.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-sc</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scan a single target carefully.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-nm-restart">-nm-restart</a> &nbsp;&nbsp;Restart Network Manager. (Only for Linux)</li>
 </ul>
 
 <h3 align="center">--show-i</h3>
@@ -333,6 +336,22 @@ Features:
 ./gapcast -i wlan0 -sc 32:4e:24:14:f2:9e -5g
 
 ./gapcast -i wlan0 -sc 32:4e:33:a7:bb:3f
+```
+
+<h3 align="center">-nm-restart</h3>
+
+<p>The -nm-restart parameter it's used to restart Network Manager for Linux systems.</p>
+
+<p>Syntax:</p>
+
+```bash
+-nm-restart
+```
+
+<p>Example:</p>
+
+```bash
+./gapcast -nm-restart
 ```
 
 <hr>
