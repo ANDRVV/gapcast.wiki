@@ -39,9 +39,11 @@ Work with pcap:
         Write to pcap file.
     -l <file>.pcap
         Load pcap file.
+
 Features:
     -sc <BSSID> : string
         Scan a single target carefully.
+
 Radar misc:
     -dbi-tx <int (or float)>
         Set TX antenna dBi.
