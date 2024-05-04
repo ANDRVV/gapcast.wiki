@@ -350,7 +350,7 @@ Radar misc:
 
 <h3 align="center">-nm-restart</h3>
 
-<p>The -nm-restart parameter is used to restart Network Manager for Linux systems.</p>
+<p>The -nm-restart parameter is used to restart Network Manager on Linux systems.</p>
 
 <p>Syntax:</p>
 
@@ -366,6 +366,9 @@ Radar misc:
 <h3 align="center">-dbi-tx</h3>
 
 <p>The -dbi-tx parameter is used to set TX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+
+> **Note**
+> This parameter applies only with the [-radar](https://github.com/ANDRVV/gapcast/wiki#-radar) or [-sc](https://github.com/ANDRVV/gapcast/wiki#-sc) parameters.
 
 <p>Syntax:</p>
 
@@ -389,6 +392,9 @@ Radar misc:
 
 <p>The -dbi-rx parameter is used to set RX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
 
+> **Note**
+> This parameter applies only with the [-radar](https://github.com/ANDRVV/gapcast/wiki#-radar) or [-sc](https://github.com/ANDRVV/gapcast/wiki#-sc) parameters.
+
 <p>Syntax:</p>
 
 ```bash
@@ -410,6 +416,9 @@ Radar misc:
 <h3 align="center">-dbm</h3>
 
 <p>The -dbi-rx parameter is used to set TX power, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+
+> **Note**
+> This parameter applies only with the [-radar](https://github.com/ANDRVV/gapcast/wiki#-radar) or [-sc](https://github.com/ANDRVV/gapcast/wiki#-sc) parameters.
 
 <p>Syntax:</p>
 
