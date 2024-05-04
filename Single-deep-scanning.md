@@ -3,6 +3,8 @@
 
 <p align="left">Adding the <code>-sc &#60;target's mac&#62;</code> parameter enables the deep scan functionality on a single target.</p>
 
+<p align="left"><strong>[OPTIONAL]</strong> Adding the <a href="https://github.com/ANDRVV/gapcast/wiki#-dbi-tx">radar misc parameters</a> like <code>-dbi-tx</code>, <code>-dbi-rx</code>, <code>-dbm</code>, another response information appears, called <strong>[CUSTOM-CONF]</strong> which returns the approximate meters of distance by applying modified parameters.</p>
+
 <h2 align="center">Loading details</h2>
 
 <p><strong>Phase 1</strong> of loading, Gapcast tries to locate the target by analyzing the channels.</p>
@@ -24,4 +26,5 @@
 <p><strong>[ANT-2DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 2 dBi.</p>
 <p><strong>[ANT-3DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 3 dBi.</p>
 <p><strong>[ANT-5DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 5 dBi.</p>
+<p><strong>[CUSTOM-CONF]</strong> -> The approximate distance between your device and the target, with custom parameters (OPTIONAL).</p>
 </p><strong>[DEVICE-TYPE]</strong> -> The device type, between STATION and ACCESS POINT.</p>
