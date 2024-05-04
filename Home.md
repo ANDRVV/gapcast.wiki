@@ -42,6 +42,13 @@ Work with pcap:
 Features:
     -sc <BSSID> : string
         Scan a single target carefully.
+Radar misc:
+    -dbi-tx <int (or float)>
+        Set TX antenna dBi.
+    -dbi-rx <int (or float)>
+	Set RX antenna dBi.
+    -dbm <int (or float)>
+	Set TX power.
 ```
 
 <h2 align="center">Description & explanations</h2>
@@ -68,6 +75,9 @@ Features:
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-sc</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scan a single target carefully.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-nm-restart">-nm-restart</a> &nbsp;&nbsp;Restart Network Manager. (Only for Linux)</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbi-tx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX antenna dBi.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbi-rx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set RX antenna dBi.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbm</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX power.</li>
 </ul>
 
 <h3 align="center">--show-i</h3>
@@ -340,7 +350,7 @@ Features:
 
 <h3 align="center">-nm-restart</h3>
 
-<p>The -nm-restart parameter it's used to restart Network Manager for Linux systems.</p>
+<p>The -nm-restart parameter is used to restart Network Manager for Linux systems.</p>
 
 <p>Syntax:</p>
 
@@ -352,6 +362,71 @@ Features:
 
 ```bash
 ./gapcast -nm-restart
+```
+<h3 align="center">-dbi-tx</h3>
+
+<p>The -dbi-tx parameter is used to set TX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+
+<p>Syntax:</p>
+
+```bash
+-dbi-tx <int (or float)>
+```
+
+<p>Example:</p>
+
+```bash
+./gapcast -i wlan0 -radar -dbi-tx 6
+
+./gapcast -i wlan0 -radar -dbi-tx 4.5 -dbm 22
+
+./gapcast -i wlan0 -radar -dbi-tx 3 -dbi-tx 4
+
+./gapcast -i wlan0 -radar -dbm 24.5 -dbi-rx 3 -dbi-tx 2
+```
+
+<h3 align="center">-dbi-rx</h3>
+
+<p>The -dbi-rx parameter is used to set RX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+
+<p>Syntax:</p>
+
+```bash
+-dbi-rx <int (or float)>
+```
+
+<p>Example:</p>
+
+```bash
+./gapcast -i wlan0 -radar -dbi-rx 3
+
+./gapcast -i wlan0 -radar -dbi-rx 4 -dbm 22
+
+./gapcast -i wlan0 -radar -dbi-rx 3.5 -dbi-tx 2
+
+./gapcast -i wlan0 -radar -dbm 24.5 -dbi-tx 4 -dbi-rx 6
+```
+
+<h3 align="center">-dbm</h3>
+
+<p>The -dbi-rx parameter is used to set TX power, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+
+<p>Syntax:</p>
+
+```bash
+-dbm <int (or float)>
+```
+
+<p>Example:</p>
+
+```bash
+./gapcast -i wlan0 -radar -dbm 23.4
+
+./gapcast -i wlan0 -radar -dbm 19
+
+./gapcast -i wlan0 -radar -dbm 22 -dbi-rx 3
+
+./gapcast -i wlan0 -radar -dbm 24.5 -dbi-tx 2 -dbi-rx 6
 ```
 
 <hr>
