@@ -75,9 +75,9 @@ Radar misc:
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Load pcap file.
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-sc</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Scan a single target carefully.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-nm-restart">-nm-restart</a> &nbsp;&nbsp;Restart Network Manager. (Only for Linux)</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbi-tx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX antenna dBi.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbi-rx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set RX antenna dBi.</li>
-      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-sc">-dbm</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX power.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-dbi-tx">-dbi-tx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX antenna dBi.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-dbi-rx">-dbi-rx</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set RX antenna dBi.</li>
+      <li><a href="https://github.com/ANDRVV/gapcast/wiki#-dbm">-dbm</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX power.</li>
 </ul>
 
 <h3 align="center">--show-i</h3>
