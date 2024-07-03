@@ -4,7 +4,7 @@
 <p align="left">The injection table is an information selection table to perform an injection with statistics and information, the current injection types are:</p>
 <ul>
 <li>Deauth: </li>
-<strong>-></strong> <code>SeqMax: 128</code>
+<strong>-></strong> <code>Seq: (Broadcast: 128, Selective: 64)</code>
 <br>
 <strong>-></strong> <code>Pkts/s (for one mac): 320</code> 
 <br>
@@ -12,7 +12,7 @@
 <br>
 <strong>-></strong> <code>SeqDelay: 180ms</code></p>
 <li>Beacon: </li>
-<strong>-></strong> <code>SeqMax: 64</code>
+<strong>-></strong> <code>Seq: 64</code>
 <br>
 <strong>-></strong> <code>Pkts/s (for one mac): 8</code> 
 <br>
