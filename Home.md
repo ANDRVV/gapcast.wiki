@@ -118,9 +118,9 @@ Radar misc:
 
 <h3 align="center">-5g</h3>
 
-<p>The -5g parameter is used to select the work band, some channels between 36 and 173 (line 24 from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
+<p>The -5g parameter is used to select the work band, some channels between 36 and 173 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
-<p>If it is not specified the default band is 2.4 Ghz, from channel 1 to 14 (line 23 from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
+<p>If it is not specified the default band is 2.4 Ghz, from channel 1 to 14 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
 <p>Syntax:</p>
 
@@ -136,7 +136,7 @@ Radar misc:
 
 <h3 align="center">-2.4+5g</h3>
 
-<p>The -2.4+5g parameter is used to select the work band, some channels between 1 and 173 (line 25 from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
+<p>The -2.4+5g parameter is used to select the work band, some channels between 1 and 173 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
 <p>Syntax:</p>
 
@@ -154,7 +154,7 @@ Radar misc:
 
 <p>The -c parameter is used to select the work channel, you can select 1 or more channels that gapcast will scan.</p>
 
-<p>If it is not specified the default band is 2.4 Ghz, from channel 1 to 14 (line 18 from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
+<p>If it is not specified the default band is 2.4 Ghz, from channel 1 to 14 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
 <p>Syntax:</p>
 
