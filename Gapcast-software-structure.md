@@ -58,7 +58,7 @@
 <p><strong>ESSID</strong> -> Shows the name of the BSSID.</p>
 <p><strong>MANUFACTURER</strong> -> Shows the device manufacturer.</p>
 
-<h2 align="center">Last rows</h2>
+<h2 align="center">Last row</h2>
 <p align="center">
     <img src="https://github.com/ANDRVV/gapcast/blob/main/images/wiki/structure/last-row.png?raw=true" alt="Last Rows">
 </p>
