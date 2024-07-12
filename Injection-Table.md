@@ -31,7 +31,7 @@
 <li>Injection specs [PURPLE]</li>
 <li>Sequence [ORANGE]</li>
 <li>Enumeration of the <i>SRC</i> or <i>DST</i> [YELLOW n.1]</li>
-<li>Address list length whichever is greater between <i>SRC</i> and <i>DST</i> [YELLOW n.2]</li>
+<li>Totals of <i>SRC</i> or <i>DST</i> [YELLOW n.2]</li>
 <li>Succeeded injections [GREEN n.2]</li>
 <li>Failed injections [RED n.2]</li>
 </ul>
