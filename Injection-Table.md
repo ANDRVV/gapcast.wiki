@@ -3,7 +3,7 @@
 
 <p align="left">The injection table is an information selection table to perform an injection with statistics and information, the current injection types are:</p>
 <ul>
-<li>Deauth: </li>
+<li>De-Auth: </li>
 <strong>-></strong> <code>Seq: (Broadcast: 128, Selective: 64)</code>
 <br>
 <strong>-></strong> <code>PktDelay: 2ms</code>
