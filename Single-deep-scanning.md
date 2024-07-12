@@ -22,7 +22,7 @@
 <p><strong>[SENDED-PKT]</strong> -> The packets sent by the target.</p>
 <p><strong>[RECEVD-PKT]</strong> -> The received packets of the target.</p>
 <p><strong>[ACK]</strong> -> The ack packets sent/received.</p>
-<p><strong>[RECEVD-DBM]</strong> -> RSSI expressed in dBm of the target.</p>
+<p><strong>[RECEVD-DBM]</strong> -> RSSI expressed in dBm of the target (The median of all received RSSI parameters).</p>
 <p><strong>[ANT-2DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 2 dBi.</p>
 <p><strong>[ANT-3DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 3 dBi.</p>
 <p><strong>[ANT-5DBI]</strong> -> The approximate distance between your device and the target, using an antenna (own antenna) with a power of 5 dBi.</p>
