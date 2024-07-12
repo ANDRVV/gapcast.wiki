@@ -10,7 +10,7 @@
 <br>
 <strong>-></strong> <code>SeqDelay: 180ms</code></p>
 <li>Beacon: </li>
-<strong>-></strong> <code>PktDelay: 102.4ms</code>
+<strong>-></strong> <code>PktDelay: 102.4ms (100 TU)</code>
 </ul>
 <h2 align="center">Injection View Structure</h2>
 <p align="center">
