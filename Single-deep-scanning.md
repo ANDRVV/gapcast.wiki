@@ -7,11 +7,11 @@
 
 <h2 align="center">Loading details</h2>
 
-<p><strong>Phase 1</strong> of loading, Gapcast tries to locate the target by analyzing the channels.</p>
+<p><strong>Stage 1</strong> of loading, Gapcast tries to locate the target by analyzing the channels.</p>
 
-<p><strong>Phase 2</strong> is the most important one, to collect all the information that's part of the target it need to send any packet, if the target is a station it could take more time.</p>
+<p><strong>Stage 2</strong> is the most important one, to collect all the information that's part of the target it need to send any packet, if the target is a station it could take more time.</p>
 
-<p><strong>Phase 3</strong> is the fastest one, here the approximate distances are calculated based on the RX antenna (own antenna) and the organization of some information.</p>
+<p><strong>Stage 3</strong> is the fastest one, here the approximate distances are calculated based on the RX antenna (own antenna) and the organization of some information.</p>
 
 <h2 align="center">Response info</h2>
 
