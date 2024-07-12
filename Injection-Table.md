@@ -6,15 +6,11 @@
 <li>Deauth: </li>
 <strong>-></strong> <code>Seq: (Broadcast: 128, Selective: 64)</code>
 <br>
-<strong>-></strong> <code>Pkts/s (for one mac): 320</code> 
-<br>
 <strong>-></strong> <code>PktDelay: 2ms</code>
 <br>
 <strong>-></strong> <code>SeqDelay: 180ms</code></p>
 <li>Beacon: </li>
 <strong>-></strong> <code>Seq: 64</code>
-<br>
-<strong>-></strong> <code>Pkts/s (for one mac): 8</code> 
 <br>
 <strong>-></strong> <code>PktDelay: 102.4ms</code>
 <br>
