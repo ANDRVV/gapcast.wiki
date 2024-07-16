@@ -53,15 +53,15 @@ Radar misc:
 	Set TX power.
 ```
 
-<h2 align="center">Description & explanations</h2>
+<h2 align="left">Description & explanations</h2>
 
-<p align="center">Gapcast is an IEEE 802.11 packet injection and analyzer software.</p> 
-<p align="center">The purpose of gapcast is to accurately detect each router's clients, analyze, capture and inject packets. Gapcast adds more and more parameters for filters and functionality during releases. <strong>Gapcast therefore requires good documentation to use the software to its fullest</strong>.</p>
+<p align="left">Gapcast is an IEEE 802.11 packet injection and analyzer software.</p> 
+<p align="left">The purpose of gapcast is to accurately detect each router's clients, analyze, capture and inject packets. Gapcast adds more and more parameters for filters and functionality during releases. <strong>Gapcast therefore requires good documentation to use the software to its fullest</strong>.</p>
 
-<p align="center">Supported platform: <strong>GNU/Linux, Windows 8.1+</strong></p>
+<p align="center">Supported platform: <strong>GNU/Linux</strong></p>
 <hr>
 
-<h2 align="center">Parameters</h2>
+<h2 align="left">Parameters</h2>
 <ul>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-show-i">-show-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shows available network interfaces.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select network interface.</li>
@@ -82,7 +82,10 @@ Radar misc:
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-dbm">-dbm</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set TX power.</li>
 </ul>
 
-<h3 align="center">--show-i</h3>
+
+<hr>
+
+<h3 align="left">--show-i</h3>
 
 <p>The -show-i parameter it is used to see all available network interfaces and see their information, such as mode, mac, channel, driver, vendor. It is used to suggest the network interface to use with the <a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> parameter.</p>
 
@@ -97,8 +100,9 @@ Radar misc:
 ```bash
 ./gapcast -show-i
 ```
+<hr>
 
-<h3 align="center">-i</h3>
+<h3 align="left">-i</h3>
 
 <p>The -i parameter is used to select the network interface that gapcast will use. Gapcast will check during initialization to make sure that <strong>monitor mode</strong> is enabled on the network card, so it is important to insert a network interface that supports it.</p>
 
@@ -112,11 +116,10 @@ Radar misc:
 
 ```bash
 ./gapcast -i wlan0
-
-./gapcast -i "Wi-Fi 2"
 ```
+<hr>
 
-<h3 align="center">-5g</h3>
+<h3 align="left">-5g</h3>
 
 <p>The -5g parameter is used to select the work band, some channels between 36 and 173 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
@@ -133,8 +136,9 @@ Radar misc:
 ```bash
 ./gapcast -i wlan0 -5g
 ```
+<hr>
 
-<h3 align="center">-2.4+5g</h3>
+<h3 align="left">-2.4+5g</h3>
 
 <p>The -2.4+5g parameter is used to select the work band, some channels between 1 and 173 (from <a href="https://github.com/ANDRVV/gapcast/blob/main/libs/libs.go">gapcast/libs/libs.go</a>).</p>
 
@@ -149,8 +153,9 @@ Radar misc:
 ```bash
 ./gapcast -i wlan0 -2.4+5g
 ```
+<hr>
 
-<h3 align="center">-c</h3>
+<h3 align="left">-c</h3>
 
 <p>The -c parameter is used to select the work channel, you can select 1 or more channels that gapcast will scan.</p>
 
@@ -187,8 +192,9 @@ Radar misc:
 ```bash
 ./gapcast -i wlan0 -2.4+5g -c 2,6,132,7,40
 ```
+<hr>
 
-<h3 align="center">-b</h3>
+<h3 align="left">-b</h3>
 
 <p>The -b parameter is used to filter the bssid, to use this parameter you must first specify a single channel. The bssid must be written separated between ":" as in the example.</p>
 
@@ -205,8 +211,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -5g -c 36 -b 90:a2:57:b1:f4:f3
 ```
+<hr>
 
-<h3 align="center">-p</h3>
+<h3 align="left">-p</h3>
 
 <p>The -p parameter is used to filter the BSSID with a prefix. All BSSIDs with that prefix will be shown.</p>
 
@@ -223,8 +230,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -2.4+5g -p 23:5
 ```
+<hr>
 
-<h3 align="center">-beacon</h3>
+<h3 align="left">-beacon</h3>
 
 <p>The -beacon parameter is used to show and record beacon packets only.</p>
 
@@ -241,8 +249,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -beacon -c 10 -radar
 ```
+<hr>
 
-<h3 align="center">-d</h3>
+<h3 align="left">-d</h3>
 
 <p>The -d parameter is used to disable shifting of inactive devices. Is the <strong>movement of devices to an inactive section not visible in the terminal</strong>. This movement is enabled when a device is inactive for <strong>30 seconds</strong>, if the device shows up after 30 seconds it becomes "active" and restores all data. If you want to deactivate the process of moving devices to the inactive section, add the <code>-d</code> parameter.</p>
 
@@ -259,8 +268,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -2.4+5g -d
 ```
+<hr>
 
-<h3 align="center">-radar</h3>
+<h3 align="left">-radar</h3>
 
 <p>The -radar parameter is used to enable <a href="https://github.com/ANDRVV/RadarRSSI">RadarRSSI</a>.</p>
 
@@ -280,8 +290,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -c 13 -b 70:12:a3:f8:e4:36 -radar
 ```
+<hr>
 
-<h3 align="center">-w</h3>
+<h3 align="left">-w</h3>
 
 <p>The -w parameter is used to record and write all the filtered packets in a pcap file, it can be important both for subsequently doing a <a href="https://github.com/ANDRVV/gapcast/wiki#-l">load</a> or for saving the EAPOL keys.</p>
 
@@ -301,8 +312,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -2.4+5g -w out1.pcap
 ```
+<hr>
 
-<h3 align="center">-l</h3>
+<h3 align="left">-l</h3>
 
 <p>The -l parameter is used to load a pcap file and restore data, can you continue scan by adding <a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a>.
 <p>If you want to update a pcap file, then load it and scan it, with the information from the previous pcap file and the new information, just set both <a href="https://github.com/ANDRVV/gapcast/wiki#-w">-w</a> and <a href="https://github.com/ANDRVV/gapcast/wiki#-l">-l</a>. <a href="https://github.com/ANDRVV/gapcast#restore-data">More info</a>.</p>
@@ -328,8 +340,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -2.4+5g -c 10,50,36,2,172 -w updated.pcap -l out.pcap
 ```
+<hr>
 
-<h3 align="center">-sc</h3>
+<h3 align="left">-sc</h3>
 
 <p>The -sc parameter it's used to scan a single target receiving multiple information, for detailed information <a href="https://github.com/ANDRVV/gapcast/wiki/Single-deep-scanning">click here</a>.</p>
 
@@ -349,8 +362,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -sc 32:4e:33:a7:bb:3f
 ```
+<hr>
 
-<h3 align="center">-nm-restart</h3>
+<h3 align="left">-nm-restart</h3>
 
 <p>The -nm-restart parameter is used to restart Network Manager on Linux systems.</p>
 
@@ -364,8 +378,9 @@ Radar misc:
 
 ```bash
 ./gapcast -nm-restart
+<hr>
 ```
-<h3 align="center">-dbi-tx</h3>
+<h3 align="left">-dbi-tx</h3>
 
 <p>The -dbi-tx parameter is used to set TX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
 
@@ -389,8 +404,9 @@ Radar misc:
 
 ./gapcast -i wlan0 -radar -dbm 24.5 -dbi-rx 3 -dbi-tx 2
 ```
+<hr>
 
-<h3 align="center">-dbi-rx</h3>
+<h3 align="left">-dbi-rx</h3>
 
 <p>The -dbi-rx parameter is used to set RX antenna dBi, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
 
@@ -414,10 +430,11 @@ Radar misc:
 
 ./gapcast -i wlan0 -radar -dbm 24.5 -dbi-tx 4 -dbi-rx 6
 ```
+<hr>
 
-<h3 align="center">-dbm</h3>
+<h3 align="left">-dbm</h3>
 
-<p>The -dbi-rx parameter is used to set TX power, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
+<p>The -dbm parameter is used to set TX power, it's useful for radar system with <a href="https://github.com/ANDRVV/gapcast/wiki#-radar">-radar</a> parameter.</p>
 
 > **Note**
 > This parameter applies only with the [-radar](https://github.com/ANDRVV/gapcast/wiki#-radar) or [-sc](https://github.com/ANDRVV/gapcast/wiki#-sc) parameters.
