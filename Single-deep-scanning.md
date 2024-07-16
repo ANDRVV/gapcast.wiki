@@ -5,11 +5,14 @@
 
 <p align="left"><strong>[OPTIONAL]</strong> Adding the <a href="https://github.com/ANDRVV/gapcast/wiki#-dbi-tx">radar misc parameters</a> like <code>-dbi-tx</code>, <code>-dbi-rx</code>, <code>-dbm</code>, another response information appears, called <strong>[CUSTOM-CONF]</strong> which returns the approximate meters of distance by applying modified parameters.</p>
 
+> [!NOTE]
+> Using this feature however discards all the other parameters, except for `-i <iface>` and the band selection such as `-5g` or `-2.4+5g`.
+
 <h2 align="center">Loading details</h2>
 
 <p><strong>Stage 1</strong> of loading, Gapcast tries to locate the target by analyzing the channels.</p>
 
-<p><strong>Stage 2</strong> is the most important one, to collect all the information that's part of the target it need to send any packet, if the target is a station it could take more time (>=10 seconds).</p>
+<p><strong>Stage 2</strong> is the most important one, to collect all the information that's part of the target it need to send any packet, if the target is a station it could take more time (>=20 seconds).</p>
 
 <p><strong>Stage 3</strong> is the fastest one, here the approximate distances are calculated based on the RX antenna (own antenna) and the organization of some information.</p>
 
