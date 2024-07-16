@@ -331,7 +331,7 @@ Radar misc:
 
 <h3 align="center">-sc</h3>
 
-<p>The -sc parameter it's used to scan a single target receiving multiple information, for detailed information <a href="https://github.com/ANDRVV/gapcast/single-deep-scanning">click here</a>.</p>
+<p>The -sc parameter it's used to scan a single target receiving multiple information, for detailed information <a href="https://github.com/ANDRVV/gapcast/wiki/Single-deep-scanning">click here</a>.</p>
 
 > **Note**
 > When using -sc all parameters except [-i](https://github.com/ANDRVV/gapcast/wiki#-i) and the parameters to change the band such as [-5g](https://github.com/ANDRVV/gapcast/wiki#-5g) or [-2.4+5g](https://github.com/ANDRVV/gapcast/wiki#-2.4+5g) they are discarded.
