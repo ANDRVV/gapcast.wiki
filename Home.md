@@ -65,7 +65,7 @@ Radar misc:
 <p align="center">Supported platform: <strong>GNU/Linux</strong></p>
 <hr>
 
-<h2 align="left">Parameters</h2>
+<h2 align="left">⚙️Parameters</h2>
 <ul>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-show-i">-show-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shows available network interfaces.</li>
       <li><a href="https://github.com/ANDRVV/gapcast/wiki#-i">-i</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select network interface.</li>
