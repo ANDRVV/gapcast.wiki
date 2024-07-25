@@ -15,7 +15,7 @@
 <li>WPA 4-Way-Handshake captured</li>
 </ul>
 <p><strong>[CHANNEL]</strong> -> The channel shown is the one Gapcast is sniffing or injecting.</p>
-<p><strong>[ELAPSED TIME]</strong> -> Is the time elapsed from the first to the last packet.</p>
+<p><strong>[ELAPSED TIME]</strong> -> Is the time elapsed from since Gapcast running.</p>
 <p><strong>[WPA-4HANDSHAKE]</strong> -> If present, displays a list of all handshakes captured with the <code>BSSID<-STATION</code> syntax.</p>
 
 <h2 align="center">BSSID row</h2>
