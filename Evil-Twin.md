@@ -103,4 +103,4 @@ exit;
 ```
 
 > [!IMPORTANT]
-> The information taken at a time must be written in a single line, if you want to save this information over time `it's better to save it separately` because gapcast when starting Evil Twin resets the `infograbbed.txt` file.
+> The information taken at a time must be written in a single line, if you want to save this information over time `it's better to save it separately` because Gapcast when starting Evil Twin resets the `infograbbed.txt` file.
