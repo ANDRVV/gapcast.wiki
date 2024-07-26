@@ -67,6 +67,6 @@ In the case of login pages, the input that the user will give will be <strong>re
         <li>Grabbed information from user inputs</li>
     </ul>
 
-<h1>How to create custom web model</h1>
+<h1 align="center">How to create custom web model</h1>
 
 <p>Documentation coming soon🚀</p>
