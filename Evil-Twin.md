@@ -44,9 +44,9 @@ In the case of login pages, the input that the user will give will be <strong>re
     <ul>
         <li>Provides details of the fake AP:</li>
         <ul>
-            <li>Name (prefixed with a blank character to prevent AP substitution issues)</li>
-            <li>MAC Address (with the last byte of the last octet modified)</li>
-            <li>Transmission channel</li>
+            <li>Name. (prefixed with a blank character to prevent AP substitution issues)</li>
+            <li>MAC Address. (with the last byte of the last octet modified)</li>
+            <li>Transmission channel.</li>
         </ul>
     </ul>
 
@@ -55,16 +55,16 @@ In the case of login pages, the input that the user will give will be <strong>re
     <ul>
         <li>Logs related to injection, detailing:</li>
         <ul>
-            <li>Start of deauthentication</li>
-            <li>Any errors of deauthentication</li>
-            <li>Conclusion of deauthentication</li>
+            <li>Start of deauthentication.</li>
+            <li>Any errors of deauthentication.</li>
+            <li>Conclusion of injection.</li>
         </ul>
     </ul>
 
 <p>🔍<strong>[INFO-GRABBED]</strong> log:</p>
     <ul>
-        <li>Interpreter for <code>apache2</code> logs (Connections, GET/POST requests with ACTION spec)</li>
-        <li>Grabbed information from user inputs</li>
+        <li>Interpreter for <code>apache2</code> logs. (Connections, GET/POST requests with ACTION spec)</li>
+        <li>Grabbed information from user inputs.</li>
     </ul>
 
 <h1 align="center">How to create custom web model</h1>
