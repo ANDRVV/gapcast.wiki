@@ -42,7 +42,7 @@ In the case of login pages, the input that the user will give will be <strong>re
 <p>🔍<strong>[LOG]</strong> log: Indicates preliminary commands before Evil Twin operation and termination.</p>
 <p>🔍<strong>[AP-INFO]</strong> log:</p>
     <ul>
-        <li>Provides details of the counterfeit access point (AP):</li>
+        <li>Provides details of the fake AP:</li>
         <ul>
             <li>Name (prefixed with a blank character to prevent AP substitution issues)</li>
             <li>MAC Address (with the last byte of the last octet modified)</li>
@@ -63,7 +63,7 @@ In the case of login pages, the input that the user will give will be <strong>re
 
 <p>🔍<strong>[INFO-GRABBED]</strong> log:</p>
     <ul>
-        <li>Interpreter for Apache2 logs (Connections, GET/POST requests with ACTION spec)</li>
+        <li>Interpreter for <code>apache2</code> logs (Connections, GET/POST requests with ACTION spec)</li>
         <li>Grabbed information from user inputs</li>
     </ul>
 
