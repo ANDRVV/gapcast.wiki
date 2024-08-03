@@ -22,7 +22,7 @@
 <li>Upon selection, an input bar will appear, After selection, an input bar will appear to fill in the victim AP.</li>
 </ol>
 <br>
-<p>🔧Alternatively, you can bypass this <strong>step 3</strong> by using the <code>-b &lt;BSSID&gt;</code> parameter to specify the BSSID directly.</p>
+<p>🔧Alternatively, you can bypass <strong>step 3</strong> by using the <code>-b &lt;BSSID&gt;</code> parameter to specify the BSSID directly.</p>
 
 <h1 align="center">🗞Setup steps</h1>
 
