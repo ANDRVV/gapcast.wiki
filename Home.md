@@ -27,11 +27,14 @@ Filter misc:
         Select BSSID prefix filter.
    -beacon
 	Shows only beacons.
-   -enc <OPEN, WPE, WPA, WPA2>
+   -enc <OPEN, WPE, WPA, WPA2, WPA3>
 	Select encryption filter.
-   -cipher <WEP, TKIP, WRAP, CCMP, WEP104>
+   -cipher <WEP, TKIP, WRAP, CCMP, WEP104, CMAC, GCMP,
+            GCMP256, CCMP256, GMAC, GMAC256, CMAC256>
         Select cipher suite filter.
-   -auth <MGT, PSK>")
+   -auth <MGT, PSK, FT/MGT256, FT/PSK, MGT256, PSK256,
+          TDLS, SAE, FT/SAE, APPeerKey, MGT-B, MGT-CNSA, FT/MGT-384,
+          FILS/MGT, FILS/MGT-384, FT/FILS-256, FT/FILS-384, FT/PSK-384, PSK-384>
         Select auth suite filter.
    -d
         Disable inactive devices hider.
